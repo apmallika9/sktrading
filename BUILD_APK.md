@@ -2,7 +2,7 @@
 
 ## Steps
 
-1. **Open a terminal** in the project root: `c:\repos\demo_test`
+1. **Open a terminal** in the project root: `c:\repos\sktrading1`
 
 2. **Go to the Android folder:**
    ```bash
@@ -17,7 +17,7 @@
 
 4. **APK output path (after a successful build):**
    ```
-   c:\repos\demo_test\android\app\build\outputs\apk\release\app-release.apk
+   c:\repos\sktrading1\android\app\build\outputs\apk\release\app-release.apk
    ```
 
 ## Install on your phone

@@ -22,7 +22,7 @@ Sample mobile app that integrates with **Zerodha Kite Connect API** using only t
 1. **Clone / open the project and install dependencies**
 
    ```bash
-   cd c:\repos\demo_test
+   cd c:\repos\sktrading1
    npm install
    ```
 
