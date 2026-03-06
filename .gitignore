@@ -1,0 +1,74 @@
+# Dependencies
+node_modules/
+
+# Expo / React Native
+.expo/
+dist/
+web-build/
+
+# Build outputs
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+*.local
+android/app/build/
+android/build/
+android/.gradle/
+ios/build/
+ios/Pods/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+# Do not commit credentials – personal use only
+src/config.js
+
+# Android
+android/local.properties
+*.apk
+*.aab
+
+# iOS
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+*.moved-aside
+*.hmap
+*.xccheckout
+
+# Logs & temp
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+logs/
+.tmp
+temp/
+tmp/
+
+# OS
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+
+# IDE / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Testing / coverage
+coverage/
+.nyc_output/
+*.lcov
+
+# Optional
+.cache/

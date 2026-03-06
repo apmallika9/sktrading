@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "sktrading",
+    "slug": "sktrading",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "scheme": "sktrading",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sktrading.app"
+    },
+    "android": {
+      "package": "com.sktrading.app"
+    },
+    "plugins": [
+      "expo-speech-recognition"
+    ]
+  }
+}
